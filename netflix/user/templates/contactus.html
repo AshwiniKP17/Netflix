@@ -1,0 +1,12 @@
+{% extend 'base.html' %}
+{% block title %}profile page{% endnlock %}
+{% block content %}
+<form action="" method="post">
+    {% carf_token %}
+    <input type="text" name="name" placeholder="enter name">
+    <input type="number" name="phoneno" placeholder="enter phoneno">
+    <input type="email" name="emil" placeholder="enter email">
+    <textarea name="feedback"></textarea>
+    <button>submit</button>
+</form>
+{% endblock %}
